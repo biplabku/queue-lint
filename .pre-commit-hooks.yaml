@@ -1,0 +1,7 @@
+- id: queue-lint
+  name: queue-lint
+  description: Flag job-queue misconfigurations (Celery, rq, kombu, agenda, apalis)
+  entry: node out/src/cli.js
+  language: node
+  files: '(\.(py|rs)$|Cargo\.toml$|requirements[^/]*\.txt$|pyproject\.toml$|poetry\.lock$|Pipfile\.lock$|uv\.lock$|package(-lock)?\.json$)'
+  pass_filenames: true

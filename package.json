@@ -1,0 +1,80 @@
+{
+  "name": "queue-lint",
+  "displayName": "queue-lint",
+  "description": "Job-queue correctness linter (apalis, Celery, rq, agenda) with rules derived from fault-injection results",
+  "version": "0.1.0",
+  "publisher": "biplabku",
+  "license": "MIT",
+  "icon": "icon.png",
+  "galleryBanner": {
+    "color": "#1f2937",
+    "theme": "dark"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/biplabku/queue-lint.git"
+  },
+  "bugs": {
+    "url": "https://github.com/biplabku/queue-lint/issues"
+  },
+  "homepage": "https://github.com/biplabku/queue-lint#readme",
+  "keywords": [
+    "celery",
+    "rq",
+    "kombu",
+    "apalis",
+    "agenda",
+    "job queue",
+    "background jobs",
+    "lint",
+    "reliability"
+  ],
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "Linters"
+  ],
+  "main": "./out/src/extension.js",
+  "bin": {
+    "queue-lint": "./out/src/cli.js"
+  },
+  "activationEvents": [
+    "onLanguage:rust",
+    "onLanguage:python",
+    "workspaceContains:Cargo.toml",
+    "workspaceContains:requirements.txt",
+    "workspaceContains:package.json"
+  ],
+  "contributes": {
+    "configuration": {
+      "title": "queue-lint",
+      "properties": {
+        "queue-lint.disabledRules": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "default": [],
+          "description": "Rule ids to skip, e.g. QL002"
+        }
+      }
+    },
+    "commands": [
+      {
+        "command": "queue-lint.runQueueChaos",
+        "title": "queue-lint: Run queue-chaos on this config"
+      }
+    ]
+  },
+  "scripts": {
+    "build": "tsc -p .",
+    "test": "tsc -p . && node --test out/test/*.test.js",
+    "package": "npx --yes @vscode/vsce package"
+  },
+  "devDependencies": {
+    "@types/node": "^20.19.43",
+    "@types/vscode": "^1.80.0",
+    "typescript": "^5.9.3"
+  }
+}

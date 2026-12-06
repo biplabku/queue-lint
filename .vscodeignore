@@ -1,0 +1,12 @@
+src/**
+test/**
+out/test/**
+**/*.map
+tsconfig.json
+node_modules/**
+.gitignore
+.pre-commit-hooks.yaml
+RESULTS.md
+THIRDPARTY.md
+*.vsix
+images/**
