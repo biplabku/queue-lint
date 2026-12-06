@@ -32,7 +32,7 @@ Details, numbers and fixes: [RULES.md](RULES.md). Results on real repos: [RESULT
 
 ## Install
 
-Download `queue-lint-0.1.0.vsix` from the [latest release](https://github.com/biplabku/queue-lint/releases/latest), then in VS Code: Extensions view → `⋯` → **Install from VSIX…** (or `code --install-extension queue-lint-0.1.0.vsix`).
+Search **queue-lint** in the VS Code Extensions view ([Marketplace page](https://marketplace.visualstudio.com/items?itemName=biplabku.queue-lint)), or download `queue-lint-0.1.0.vsix` from the [latest release](https://github.com/biplabku/queue-lint/releases/latest), then in VS Code: Extensions view → `⋯` → **Install from VSIX…** (or `code --install-extension queue-lint-0.1.0.vsix`).
 
 ## Build from source
 
