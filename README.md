@@ -30,7 +30,11 @@ Checks Rust (`.rs`, `Cargo.toml`), Python (Celery, rq) files and dependency mani
 
 Details, numbers and fixes: [RULES.md](RULES.md). Results on real repos: [RESULTS.md](RESULTS.md).
 
-## Use
+## Install
+
+Download `queue-lint-0.1.0.vsix` from the [latest release](https://github.com/biplabku/queue-lint/releases/latest), then in VS Code: Extensions view → `⋯` → **Install from VSIX…** (or `code --install-extension queue-lint-0.1.0.vsix`).
+
+## Build from source
 
     npm install && npm test
     node out/src/cli.js <path>...      # exit 1 if anything is found
