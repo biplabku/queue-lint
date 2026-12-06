@@ -19,7 +19,7 @@ const argv = process.argv.slice(2);
 const includeTests = argv.includes('--include-tests'), verbose = argv.includes('--verbose');
 const args = argv.filter(a => !a.startsWith('--'));
 if (!args.length) { console.error('usage: queue-lint [--include-tests] [--verbose] <path>...'); process.exit(2); }
-let n = 0;
+let n = 0, warnings = 0;
 for (const a of args) {
   const files: ProjectFile[] = [];
   for (const f of walk(a)) {
@@ -28,10 +28,10 @@ for (const a of args) {
   }
   const ctx = buildContext(files, includeTests);
   for (const f of files) for (const x of lintText(f.path, f.text, [], ctx)) {
-    n++;
+    n++; if (x.severity === 'warning') warnings++;
     console.log(`${f.path}:${x.line + 1}:${x.col + 1} ${x.severity} ${x.rule} ${x.message}`);
   }
   if (verbose) for (const u of ctx.unresolved) console.log(`${u.path}:${u.line + 1} unresolved QL003 visibility_timeout=${u.expr}`);
 }
-console.error(`${n} finding(s)`);
-process.exit(n ? 1 : 0);
+console.error(`${n} finding(s), ${warnings} warning(s)`);
+process.exit(warnings ? 1 : 0);

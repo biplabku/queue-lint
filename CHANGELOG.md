@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.1
+- CLI and pre-commit hook fail only on warnings; info findings (QL002, QL004, QL007) print but exit 0, so a correct Celery reliable-mode config no longer blocks a commit.
+- QL003: clearer evidence label.
+
 ## 0.1.0
 - QL005: warn on kombu 5.7.0 pinned or locked (requirements*.txt, pyproject.toml, poetry.lock, Pipfile.lock, uv.lock).
 - QL006: warn on npm `agenda` <= 6.2.8 (package.json, package-lock.json).

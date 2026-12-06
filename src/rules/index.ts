@@ -167,7 +167,7 @@ function ql003(path: string, lines: string[], text: string, ctx: ProjectContext)
     if (v === undefined && /^[A-Za-z_]\w*$/.test(expr)) v = ctx.consts.get(expr);
     if (v === undefined) { ctx.unresolved.push({ path, line: i, expr }); return; }
     if (v < CELERY_VT_MIN) out.push({ rule: 'QL003', severity: 'warning', line: i, col: m.index, endCol: m.index + m[0].length,
-      message: `Celery visibility_timeout=${v}s: messages not acked within this window are redelivered, so any task running longer gets duplicated. With 2 s the reliable-mode run showed 12-22% duplicates on broker restart; with 10 s, 0.1% (that matrix's tasks were short). Set it above your longest task runtime/ETA. [queue-chaos FINDINGS.md, Retracted 2026-11-26]` });
+      message: `Celery visibility_timeout=${v}s: messages not acked within this window are redelivered, so any task running longer gets duplicated. With 2 s the reliable-mode run showed 12-22% duplicates on broker restart; with 10 s, 0.1% (that matrix's tasks were short). Set it above your longest task runtime/ETA. [queue-chaos FINDINGS.md 2026-11-26: duplicates traced to this setting, not a Celery bug]` });
   });
   return out;
 }

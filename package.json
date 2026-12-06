@@ -2,7 +2,7 @@
   "name": "queue-lint",
   "displayName": "queue-lint",
   "description": "Job-queue correctness linter (apalis, Celery, rq, agenda) with rules derived from fault-injection results",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "publisher": "biplabku",
   "license": "MIT",
   "icon": "icon.png",

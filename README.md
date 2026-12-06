@@ -32,14 +32,14 @@ Details, numbers and fixes: [RULES.md](RULES.md). Results on real repos: [RESULT
 
 ## Install
 
-Search **queue-lint** in the VS Code Extensions view ([Marketplace page](https://marketplace.visualstudio.com/items?itemName=biplabku.queue-lint)), or download `queue-lint-0.1.0.vsix` from the [latest release](https://github.com/biplabku/queue-lint/releases/latest), then in VS Code: Extensions view → `⋯` → **Install from VSIX…** (or `code --install-extension queue-lint-0.1.0.vsix`).
+Search **queue-lint** in the VS Code Extensions view ([Marketplace page](https://marketplace.visualstudio.com/items?itemName=biplabku.queue-lint)), or download `queue-lint-0.1.1.vsix` from the [latest release](https://github.com/biplabku/queue-lint/releases/latest), then in VS Code: Extensions view → `⋯` → **Install from VSIX…** (or `code --install-extension queue-lint-0.1.1.vsix`).
 
 ## Build from source
 
     npm install && npm test
-    node out/src/cli.js <path>...      # exit 1 if anything is found
+    node out/src/cli.js <path>...      # exit 1 on any warning; info findings print but pass
     npm run package                    # builds a .vsix
-    code --install-extension queue-lint-0.1.0.vsix
+    code --install-extension queue-lint-0.1.1.vsix
 
 Disable rules with the `queue-lint.disabledRules` setting.
 
@@ -60,7 +60,7 @@ The `publisher` in package.json (`biplabku`) and the repository URLs (`https://g
 
     npm test && npm run package
     npx @vscode/vsce publish        # VS Code Marketplace; needs a publisher and a PAT
-    npx ovsx publish queue-lint-0.1.0.vsix -p <token>   # Open VSX; namespace must exist (npx ovsx create-namespace <publisher>)
+    npx ovsx publish queue-lint-0.1.1.vsix -p <token>   # Open VSX; namespace must exist (npx ovsx create-namespace <publisher>)
 
 ### pre-commit
 
