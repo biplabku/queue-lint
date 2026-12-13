@@ -225,7 +225,7 @@ function ql005(text: string): Finding[] {
 const AGENDA_FIXED = [6, 2, 8];
 function ql006(path: string, text: string): Finding[] {
   const out: Finding[] = [];
-  const msg = 'agenda <= 6.2.8: jobs that wait in the local queue can run twice (agenda/agenda#1824); fix in PR agenda/agenda#1825 (open). [queue-chaos D12b flag 2: 284 duplicate runs in 9,600 jobs without the fix, 0 with it]';
+  const msg = 'agenda <= 6.2.8: jobs that wait in the local queue can run twice (agenda/agenda#1824); fixed in agenda 6.2.9 (agenda/agenda#1827); upgrade. [queue-chaos D12b flag 2: 284 duplicate runs in 9,600 jobs without the fix, 0 with it]';
   const lock = /package-lock\.json$/.test(path);
   const res = lock
     ? [/"node_modules\/agenda"\s*:\s*\{\s*"version"\s*:\s*"([^"]+)"/g, /"agenda"\s*:\s*\{\s*"version"\s*:\s*"([^"]+)"/g]

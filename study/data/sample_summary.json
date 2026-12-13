@@ -1,0 +1,22 @@
+{
+ "celery": {
+  "candidates": 1698,
+  "eligible": 101,
+  "sampled": 101
+ },
+ "rq": {
+  "candidates": 1587,
+  "eligible": 111,
+  "sampled": 111
+ },
+ "agenda": {
+  "candidates": 835,
+  "eligible": 21,
+  "sampled": 21
+ },
+ "apalis": {
+  "candidates": 264,
+  "eligible": 44,
+  "sampled": 44
+ }
+}

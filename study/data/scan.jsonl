@@ -1,0 +1,277 @@
+{"family": "celery", "repo": "3cn-ecn/nantralPlatform", "commit": "1ed4a574a6ff01f7a8ddd861397f492394928756", "included": true, "hits": [], "lint_rc": 0}
+{"family": "celery", "repo": "AIRI-Institute/gigaevo-platform", "commit": "d2e39ec19f40b00ec455ea26d4058ef2fb4fdabf", "included": true, "hits": [], "lint_rc": 0}
+{"family": "celery", "repo": "AndersonBY/vector-vein", "commit": "2f3de8257966783be234bfd361c4a20cb4d1fdc9", "included": true, "hits": [], "lint_rc": 0}
+{"family": "celery", "repo": "BetterAngelsLA/monorepo", "commit": "78a2516f7ab20fc26b71f9a8ef7f8d64e92e8999", "included": true, "hits": [{"file": "uv.lock", "line": 1284, "rule": "QL005"}], "lint_rc": 1}
+{"family": "celery", "repo": "Bhardwaj-Saurabh/OmniSupply-AI-Multi-Agent-Supply-Chain-Intelligence-Platform", "commit": "0b486e30f1af5a2875f19aacda08f2ba943816f3", "included": true, "hits": [], "lint_rc": 0}
+{"family": "celery", "repo": "BillSchumacher/Athena", "commit": "f30387f5f15f5b61a9249fd3a7d0aafccc123102", "included": true, "hits": [], "lint_rc": 0}
+{"family": "celery", "repo": "Dacid99/Eonvelope", "commit": "0a4c85f75aeebf9ccf9f17bf9151555e33a8bbbf", "included": true, "hits": [], "lint_rc": 0}
+{"family": "celery", "repo": "EBI-Metagenomics/emgapi", "commit": "f172b8ad3e2e76fec2dcb4589a571a287cd68554", "included": true, "hits": [], "lint_rc": 0}
+{"family": "celery", "repo": "ExoOnix/enviro", "commit": "d16d96be7875d3a2fe3ce224ba9d26cfeffdeb8e", "included": true, "hits": [], "lint_rc": 0}
+{"family": "celery", "repo": "Fosowl/agenticSeek", "commit": "4e3fb7565aad8d12b83c52886bf09e5587122b07", "included": true, "hits": [], "lint_rc": 0}
+{"family": "celery", "repo": "Geoportail-Luxembourg/geoportailv3", "commit": "ad215537fb934c4caefc75f65ea947eb7b605a04", "included": true, "hits": [], "lint_rc": 0}
+{"family": "celery", "repo": "Harmeet10000/AgentNexus-LangChain-FastAPI", "commit": "d87807eeee00788e69fa9f386c7947e1333ae602", "included": true, "hits": [], "lint_rc": 0}
+{"family": "celery", "repo": "Houseofmvps/codesight", "commit": "f9a43d70f0a6538c845884242894d6c0c02f0950", "included": true, "hits": [], "lint_rc": 0}
+{"family": "celery", "repo": "HuangYincan/VideoNote-MCP", "commit": "401baad1853c238ec767e425db73965eecede39d", "included": false}
+{"family": "celery", "repo": "Juanpacol/Ether", "commit": "00e9aac786cdf8b8e72e61671125589675574c91", "included": true, "hits": [], "lint_rc": 0}
+{"family": "celery", "repo": "Lehsqa/robyn-config", "commit": "72b3f0a11c80a4cc580c92aa68beba7538cb405b", "included": false}
+{"family": "celery", "repo": "MTES-MCT/apilos", "commit": "7d5508e921132eb81b2aeccee675f5ec1522812b", "included": true, "hits": [], "lint_rc": 0}
+{"family": "celery", "repo": "Mlilion/CodataAdmin", "commit": "5ea569d2d14166fcf876f26e25783a5d19f143b3", "included": false}
+{"family": "celery", "repo": "NVIDIA-AI-Blueprints/ai-model-distillation-for-financial-data", "commit": "6422dad23dbad2072a9b1407354803307676f1a1", "included": true, "hits": [], "lint_rc": 0}
+{"family": "celery", "repo": "OpenVanguard/remma-o1", "commit": "4bfaace7fb7658c3072f7db35407dd292e8108e7", "included": true, "hits": [], "lint_rc": 0}
+{"family": "celery", "repo": "OrionStarAI/DeepV-Ki", "commit": "7db1f643e6811bbf90dbe2633a2e8c290df5bd84", "included": true, "hits": [{"file": "api/celery_config.py", "line": 43, "rule": "QL004"}], "lint_rc": 0}
+{"family": "celery", "repo": "Orlllem/seld_wav2vec2", "commit": "31081cd6ae06c2d15b9b244026918b0cf43960dd", "included": true, "hits": [], "lint_rc": 0}
+{"family": "celery", "repo": "OurPlanscape/Planscape", "commit": "37073e08c8349d1bd143534c5436c289ab9e2633", "included": true, "hits": [], "lint_rc": 0}
+{"family": "celery", "repo": "Papr-ai/memory-opensource", "commit": "65c1ae1c43f5039674fa36a132463c8a5759339d", "included": true, "hits": [], "lint_rc": 0}
+{"family": "celery", "repo": "Qingyon-AI/Revornix", "commit": "b2b57c54201f753d0c92d8610fe3e56bde9f6dd5", "included": true, "hits": [{"file": "app/common/celery/app.py", "line": 49, "rule": "QL004"}, {"file": "worker/tests_integration/test_write_idempotency.py", "line": 3, "rule": "QL008"}], "lint_rc": 1}
+{"family": "celery", "repo": "RegioHelden/django-datawatch", "commit": "1e3afc98c4bce792e6ef9b6c49af9eba99961314", "included": true, "hits": [], "lint_rc": 0}
+{"family": "celery", "repo": "Syslifters/sysreptor", "commit": "4a2dd975be70c2daa4b1f20a15c5e04139d88fac", "included": true, "hits": [{"file": "api/poetry.lock", "line": 3170, "rule": "QL005"}], "lint_rc": 1}
+{"family": "celery", "repo": "TechSquidTV/Hermes", "commit": "2bd6b41d475b264625ea1e7d284b1b106a6d99d5", "included": true, "hits": [{"file": "packages/hermes-api/uv.lock", "line": 1361, "rule": "QL005"}], "lint_rc": 1}
+{"family": "celery", "repo": "TiBillet/LaBoutik", "commit": "892dc616d6a62626bf5d68a8c3e49f019fe381d4", "included": true, "hits": [], "lint_rc": 0}
+{"family": "celery", "repo": "TkTech/celery-heimdall", "commit": "94f9240cb9a305ccbc84de3eeb3a1ffaf65451ec", "included": true, "hits": [], "lint_rc": 0}
+{"family": "celery", "repo": "TreyWW/MyFinances", "commit": "8abb11849feff917920f424780676a07bf9a8be2", "included": true, "hits": [], "lint_rc": 0}
+{"family": "celery", "repo": "Z-Sigma/neuron", "commit": "07c82d112e6496dd6382b80347f8540e7a597e73", "included": true, "hits": [], "lint_rc": 0}
+{"family": "celery", "repo": "adrianco/consciousness", "commit": "d76c561c10fd5eed88893d5c5aa80347e5e77da8", "included": true, "hits": [], "lint_rc": 0}
+{"family": "celery", "repo": "aiming-lab/ClawArena", "commit": "630efd8a0d1dc8189718226c7da158cbe4c2fe64", "included": true, "hits": [], "lint_rc": 0}
+{"family": "celery", "repo": "airqo-platform/AirQo-api", "commit": "4477bd2a2d2ed321481eebc04ffa15ea0eaa1145", "included": true, "hits": [], "lint_rc": 0}
+{"family": "celery", "repo": "ajaidanial/gipsy_avenger", "commit": "fd33b99b2d368913f416427bc4e8c9b18edbf456", "included": true, "hits": [], "lint_rc": 0}
+{"family": "celery", "repo": "alexzhangs/shadowsocks-manager", "commit": "7182786e3c5dd0679ffb861a715eca94a074d0b3", "included": true, "hits": [], "lint_rc": 0}
+{"family": "celery", "repo": "apecloud/ApeRAG", "commit": "8668010b5227d1bdccc63e3709a53afda19f9227", "included": true, "hits": [{"file": "config/celery.py", "line": 26, "rule": "QL008"}], "lint_rc": 1}
+{"family": "celery", "repo": "backend-developers-ltd/ComputeHorde", "commit": "b71abb6050493affc24c5d90bb6134845bc499c7", "included": true, "hits": [], "lint_rc": 0}
+{"family": "celery", "repo": "barrycarey/RedditRepostSleuth", "commit": "39da3dca234d859dcd8c6bcf0855d3423b25a7a4", "included": true, "hits": [], "lint_rc": 0}
+{"family": "celery", "repo": "brianjp93/lolsite", "commit": "6dde6453e20d757013270de0f26f91c17453c03f", "included": true, "hits": [], "lint_rc": 0}
+{"family": "celery", "repo": "cansarigol/pdbr", "commit": "769891937640bd3470308d005bd9123a8076f46e", "included": true, "hits": [], "lint_rc": 0}
+{"family": "celery", "repo": "codecentric/llm-eval", "commit": "edb933cdfa38f01caf172010d82be023d84aefea", "included": true, "hits": [], "lint_rc": 0}
+{"family": "celery", "repo": "conda-incubator/conda-store", "commit": "b0bb132c42271f77e2d9fade4606dfcbb66d783d", "included": true, "hits": [], "lint_rc": 0}
+{"family": "celery", "repo": "curvedinf/wove", "commit": "c71a5368c431a3a027b1e8e3ea4d8e8d75319034", "included": true, "hits": [], "lint_rc": 0}
+{"family": "celery", "repo": "cytomine/cytomine", "commit": "16cbf4f6322ee765504d2c51e11cbaa46477fac6", "included": true, "hits": [], "lint_rc": 0}
+{"family": "celery", "repo": "daniel-st3/ai-cfo-agent", "commit": "fc566bbc3ccb9649948e50389b4e4b9a29421d26", "included": true, "hits": [], "lint_rc": 0}
+{"family": "celery", "repo": "dash-ai-labs/dashai-backend", "commit": "d1170af9293b257189414ae9684387c400aa1a16", "included": true, "hits": [], "lint_rc": 0}
+{"family": "celery", "repo": "deveshshrestha20/FastAPI_Project_Starter", "commit": "c394f30c3029dd6c2b2bf2994ac24ee4e3c0298e", "included": false}
+{"family": "celery", "repo": "django-control-room/dj-celery-panel", "commit": "b170fd647ceddf5ed2df62d9436b9276e53b0f05", "included": true, "hits": [], "lint_rc": 0}
+{"family": "celery", "repo": "edurange/edurange3", "commit": "b226885117d06a3c5fc209680c981d485274ed7e", "included": true, "hits": [], "lint_rc": 0}
+{"family": "celery", "repo": "emfpdlzj/django-deploy-probes", "commit": "0af1e98e649aa6b72459e1fcc9719efdc7142662", "included": true, "hits": [{"file": "uv.lock", "line": 782, "rule": "QL005"}], "lint_rc": 1}
+{"family": "celery", "repo": "enku/gentoo-build-publisher", "commit": "0165e21375692c0748a028a98a835d9958240967", "included": true, "hits": [], "lint_rc": 0}
+{"family": "celery", "repo": "fonhorst/grader", "commit": "48327b29459f8887429a613830614f5a49d448fd", "included": true, "hits": [], "lint_rc": 0}
+{"family": "celery", "repo": "forestdatapartnership/whisp-app", "commit": "35a447ed067f49f3eba0cc0bf51b14d6699c7439", "included": true, "hits": [{"file": "api/src/worker/celery_app.py", "line": 32, "rule": "QL008"}], "lint_rc": 1}
+{"family": "celery", "repo": "getholly/holly", "commit": "cf42f7e3fb6dfd4e1b5ddabee15333dab8e82b72", "included": true, "hits": [], "lint_rc": 0}
+{"family": "celery", "repo": "google-marketing-solutions/Tightlock", "commit": "69925d7b47970bd6174a0677570954c5e7965ff2", "included": false}
+{"family": "celery", "repo": "gridhead/syncstar", "commit": "a8e4697449c6a529767c660d32d4a0368c726be2", "included": true, "hits": [], "lint_rc": 0}
+{"family": "celery", "repo": "healthsites/healthsites", "commit": "0e254a0d12692adfa37dce6fa57bf8c91f677e82", "included": false}
+{"family": "celery", "repo": "hiddify/hiddifypanel", "commit": "b540907e350ec826f5d7a9ed076c7dc562606881", "included": true, "hits": [], "lint_rc": 0}
+{"family": "celery", "repo": "ifwenvlook/blog", "commit": "e897e55a71bfa351fc8c73a9ab699e691cbead55", "included": true, "hits": [], "lint_rc": 0}
+{"family": "celery", "repo": "iloveitaly/celery-healthcheck", "commit": "2239f209c003fd223ca8b6fb6164ea6d8eb9e420", "included": true, "hits": [{"file": "uv.lock", "line": 407, "rule": "QL005"}], "lint_rc": 1}
+{"family": "celery", "repo": "iloveitaly/crypto-index-fund-bot", "commit": "da5633fd6c9adf3957cf134db2a84e9a1f7466bd", "included": true, "hits": [], "lint_rc": 0}
+{"family": "celery", "repo": "iobruno/data-engineering-labs", "commit": "fa42da46563d4448d86e896eea505bc4ef7f76ef", "included": true, "hits": [], "lint_rc": 0}
+{"family": "celery", "repo": "islamdev99/Protype.AI", "commit": "76a4f4e1d0b638f02f80a451702de61d643867dd", "included": true, "hits": [], "lint_rc": 0}
+{"family": "celery", "repo": "itsDersty/django-neural-feed", "commit": "50fe52aaac1e84b8ce5802a07b50cd3a2e49f3d6", "included": true, "hits": [], "lint_rc": 0}
+{"family": "celery", "repo": "kitware-resonant/cookiecutter-resonant", "commit": "e837fe93a35d8f5973343d12fe2b7d768ec18ac3", "included": true, "hits": [{"file": "django-resonant-settings/uv.lock", "line": 339, "rule": "QL005"}], "lint_rc": 1}
+{"family": "celery", "repo": "kmeanskaran/agent-harness-ops", "commit": "6cb86ab7ca8990cfc0e1117f130ad25f96880997", "included": true, "hits": [{"file": "app/worker/celery_app.py", "line": 19, "rule": "QL008"}], "lint_rc": 1}
+{"family": "celery", "repo": "laishiwen/sven-family", "commit": "0de05047ef133501d5b3112ea35db1570ad2de57", "included": true, "hits": [], "lint_rc": 0}
+{"family": "celery", "repo": "legioncodeinc/vibe-coding-tools", "commit": "325652ddf59074dbfb0047954c3f4a9f42e21e5d", "included": true, "hits": [{"file": "plugins/backend-and-desktop-tools/skills/python-stinger/templates/celery-task.py", "line": 36, "rule": "QL008"}], "lint_rc": 1}
+{"family": "celery", "repo": "liujh0729-jpg/aipdd-drama-agent", "commit": "9d39ffd1b33962a7e5481918ecc7468aedf4d898", "included": true, "hits": [], "lint_rc": 0}
+{"family": "celery", "repo": "ljxpython/flask_platform_srv", "commit": "665550fc2e0b49691b82580cbcc06e2e7ea6f38a", "included": true, "hits": [], "lint_rc": 0}
+{"family": "celery", "repo": "mitodl/mitxpro", "commit": "e6dc7a8387f1c176afb3865366ce33cc218af2ab", "included": true, "hits": [{"file": "courseware/tasks.py", "line": 9, "rule": "QL008"}, {"file": "ecommerce/tasks.py", "line": 11, "rule": "QL008"}, {"file": "hubspot_xpro/tasks.py", "line": 156, "rule": "QL008"}, {"file": "mitxpro/tasks.py", "line": 11, "rule": "QL008"}, {"file": "uv.lock", "line": 1516, "rule": "QL005"}], "lint_rc": 1}
+{"family": "celery", "repo": "mitodl/open-edx-plugins", "commit": "8204230daa4572282234ce32532e78567e3a6824", "included": true, "hits": [{"file": "src/ol_social_auth/ol_social_auth/tasks.py", "line": 12, "rule": "QL008"}], "lint_rc": 1}
+{"family": "celery", "repo": "mockvox/mockvox", "commit": "3d5febeb54e33a54eb5301485f5d59b126de2781", "included": true, "hits": [{"file": "src/mockvox/config/celery.py", "line": 34, "rule": "QL008"}], "lint_rc": 1}
+{"family": "celery", "repo": "openedx/edx-proctoring", "commit": "8d690ff169a18dbc5fab7dd71d596a484f613627", "included": true, "hits": [], "lint_rc": 0}
+{"family": "celery", "repo": "oxpull/django-ox", "commit": "ba9569b33a694c9597d608bca9090f7648c6af23", "included": true, "hits": [], "lint_rc": 0}
+{"family": "celery", "repo": "p2pu/learning-circles", "commit": "81b8f2b806e0d363f727e33f44490748c90355d6", "included": true, "hits": [], "lint_rc": 0}
+{"family": "celery", "repo": "pontoon-data/Pontoon", "commit": "e5b318dedce8ca8d36913e825e5be73a421f7737", "included": true, "hits": [{"file": "data-transfer/pontoon/pontoon/celery/celeryconfig.py", "line": 18, "rule": "QL008"}], "lint_rc": 1}
+{"family": "celery", "repo": "prodaft/cradle", "commit": "9d56aec25abf5dabdb55987c0d4b4bdde873e22d", "included": true, "hits": [], "lint_rc": 0}
+{"family": "celery", "repo": "ragpi/ragpi", "commit": "bc24b698ff3ad12c43e87258b8469f08de9829ae", "included": true, "hits": [], "lint_rc": 0}
+{"family": "celery", "repo": "reef-technologies/cookiecutter-rt-django", "commit": "660810391c73a5519b522a0db0e24c5b9718633f", "included": true, "hits": [], "lint_rc": 0}
+{"family": "celery", "repo": "rjalexa/fastapi-async", "commit": "690cc7bc3c2170ba0022e3d06931bdc5bc54acf2", "included": true, "hits": [], "lint_rc": 0}
+{"family": "celery", "repo": "sarturko-maker/lq-ai-fork", "commit": "82904157a155ad2926e4ba64447087f7ef1cdb45", "included": false}
+{"family": "celery", "repo": "selinon/selinon", "commit": "d3a6f3178242dee9a69608e493a9d5ccbf10ca91", "included": true, "hits": [{"file": "selinon/dispatcher.py", "line": 29, "rule": "QL008"}, {"file": "selinon/task_envelope.py", "line": 28, "rule": "QL008"}, {"file": "test/selinon/dispatcher.py", "line": 29, "rule": "QL008"}, {"file": "test/selinon/task_envelope.py", "line": 28, "rule": "QL008"}], "lint_rc": 1}
+{"family": "celery", "repo": "shanbay/sea", "commit": "1e7f074e72b3227f4066e1ce8d3b41a83cd1e32a", "included": true, "hits": [], "lint_rc": 0}
+{"family": "celery", "repo": "shantanushubham/PythonC23", "commit": "79b029b79bec94e06688b4fc6ad78ceeac03d3a9", "included": true, "hits": [{"file": "ledger_app/celery_app_demo/uv.lock", "line": 110, "rule": "QL005"}, {"file": "ledger_app/django_backend/uv.lock", "line": 250, "rule": "QL005"}], "lint_rc": 1}
+{"family": "celery", "repo": "shivama205/DocBrain", "commit": "00f02786497c2dc99172d833162361c68444514f", "included": true, "hits": [{"file": "app/worker/celery.py", "line": 80, "rule": "QL008"}], "lint_rc": 1}
+{"family": "celery", "repo": "sio2project/oioioi", "commit": "8793c82957aa1d1df2628db3f135e017a9090fc8", "included": true, "hits": [], "lint_rc": 0}
+{"family": "celery", "repo": "suiteterritoriale/messages", "commit": "bda459b0021146af9128da7c0fb9eddcb83b1359", "included": true, "hits": [{"file": "src/backend/core/services/push/tasks.py", "line": 159, "rule": "QL008"}], "lint_rc": 1}
+{"family": "celery", "repo": "sumaro2101/BaseFastAPI", "commit": "292aae5f2ab3959d5116a3cc9f8ec0e5dcbfd822", "included": true, "hits": [], "lint_rc": 0}
+{"family": "celery", "repo": "testdevhome/Autotestplat", "commit": "78ffaa365c593bee2d8224d34920b63837f5f40f", "included": true, "hits": [], "lint_rc": 0}
+{"family": "celery", "repo": "the-momentum/python-ai-kit", "commit": "aa6b918dd1d84ed09c8b9debe5aa55a336b81952", "included": false}
+{"family": "celery", "repo": "tlambert03/FPbase", "commit": "f7dff0811096f417df97904cc8ffcf5e5f0af1ef", "included": true, "hits": [], "lint_rc": 0}
+{"family": "celery", "repo": "velocitybolt/open-extract", "commit": "57d48fb99f8da2bf8da4d93ef4d5b4182daf199e", "included": true, "hits": [], "lint_rc": 0}
+{"family": "celery", "repo": "voidf/bot_irori", "commit": "a112468cae0c229a9b6ed7e4335d7e5a90718732", "included": true, "hits": [], "lint_rc": 0}
+{"family": "celery", "repo": "waldur/waldur-mastermind", "commit": "76a201b028733ca3530b32c16e0fe838d9c2c831", "included": true, "hits": [{"file": "src/waldur_mastermind/marketplace/api_keys/tasks.py", "line": 73, "rule": "QL008"}, {"file": "uv.lock", "line": 1347, "rule": "QL005"}], "lint_rc": 1}
+{"family": "celery", "repo": "weni-ai/bothub-engine", "commit": "5e5c22c3ac7e7593696ee962fc31d533feef1a41", "included": true, "hits": [], "lint_rc": 0}
+{"family": "celery", "repo": "y-scope/clp", "commit": "44ca624ebbff17b54324c8198a2729ea972deb96", "included": true, "hits": [], "lint_rc": 0}
+{"family": "celery", "repo": "yinshaojun001/job-search-engine-foundation", "commit": "7f9aa931cf562d25cd20e85e60b1b3a6162bf394", "included": true, "hits": [], "lint_rc": 0}
+{"family": "celery", "repo": "zhangzhanglaila/ai-montage-agent", "commit": "0a010202e2ede7c9b2e20e06d10520942e84a44c", "included": true, "hits": [], "lint_rc": 0}
+{"family": "rq", "repo": "AKSW/LLM-KG-Bench", "commit": "07f6f62c7ea892c762bbf5c02025a6ff983f1a91", "included": false}
+{"family": "rq", "repo": "AaronGIG/pdf2zh-desktop", "commit": "3898f1b1da1b201f117896b876af15cb068ba4e9", "included": false}
+{"family": "rq", "repo": "Accio-Lab/Dressage", "commit": "3e3142fe8ea07e4504c3b20a936a4c201a3de44c", "included": false}
+{"family": "rq", "repo": "AlexandreProenca/django-auto-rest-project", "commit": "d25417a13d2636086b622159a63b0312bb184874", "included": false}
+{"family": "rq", "repo": "ArthurVerrez/chaque-euro", "commit": "aefbded3916316fbce2ec39456e58851dff67ce2", "included": false}
+{"family": "rq", "repo": "AweAI-Team/AweAgent", "commit": "2c3fd84b9c705fed318af762eee2b23b57a9b5d1", "included": false}
+{"family": "rq", "repo": "BulletTrade/bullet-trade", "commit": "9c34c213753c51883852a7bf528dd216b2c8fa3f", "included": false}
+{"family": "rq", "repo": "COSS-India/VoicEra", "commit": "6b93979cc5b758c38c9a8cd3773c10c6ddd4155a", "included": false}
+{"family": "rq", "repo": "CYWang735/Video-Coder", "commit": "936f0731d20e39e6c192cf255808ee055b45f5f4", "included": false}
+{"family": "rq", "repo": "Exgentic/exgentic", "commit": "ae8d10f7f1e29d2b08d8a5d41bafa16836004998", "included": true, "hits": [], "lint_rc": 0}
+{"family": "rq", "repo": "Geobatpo07/datahut-duckhouse", "commit": "d78a56fe6bc6c3e19af0b61ae53734f29e5b7853", "included": false}
+{"family": "rq", "repo": "Geoportail-Luxembourg/geoportailv3", "commit": "ad215537fb934c4caefc75f65ea947eb7b605a04", "included": false}
+{"family": "rq", "repo": "HEA1OR/Embodied-Tree-of-Thoughts", "commit": "8fc56d9f846f2e775bd60a855a23125e80e98225", "included": false}
+{"family": "rq", "repo": "HighTorque-Robotics/Panthera_HT_SDK_Extensions", "commit": "3a8ad16d292e4d8b82e3933afffdf1c2c700496e", "included": false}
+{"family": "rq", "repo": "IBM/vakra", "commit": "0e42cfd095692ea95248c8bd7afab963a0ba865b", "included": false}
+{"family": "rq", "repo": "IDIASLab/SparkKG-ML", "commit": "6c76f1030f064cc21fec923729062c2a20560e6d", "included": false}
+{"family": "rq", "repo": "Infleqtion/client-superstaq", "commit": "9b013632844fc958186593017f7e35064908a6b4", "included": false}
+{"family": "rq", "repo": "Jelly-RDF/pyjelly", "commit": "5f404ae72f16fa7a604e6b42e5c88181361b6d70", "included": false}
+{"family": "rq", "repo": "Lehsqa/robyn-config", "commit": "72b3f0a11c80a4cc580c92aa68beba7538cb405b", "included": false}
+{"family": "rq", "repo": "LeslieLeung/glean", "commit": "74cf704d9151d4c6aa5573d5380d4f345d50ff04", "included": false}
+{"family": "rq", "repo": "Machine-Learning-Tokyo/MLTx2020", "commit": "4982b8ad8c633753310a7488fdddebcc22f92a1c", "included": true, "hits": [], "lint_rc": 0}
+{"family": "rq", "repo": "NJU-R-L-Group-Embodied-Lab/uni-lavira-code", "commit": "215e7aca072b9b932bcde4d3a28c80434ff39caa", "included": false}
+{"family": "rq", "repo": "OpenQARP/openqarp", "commit": "3dbf601798449ce5ed2671eeca512d06a305ff97", "included": false}
+{"family": "rq", "repo": "Peregrine123/ROPD_official", "commit": "6b8d364de4e2cd02672c5d225295fda3bed82128", "included": false}
+{"family": "rq", "repo": "PolicyEngine/policyengine-api", "commit": "76dfcbd5d153b70163658007183184b7c197b4d2", "included": true, "hits": [], "lint_rc": 0}
+{"family": "rq", "repo": "QuEraComputing/quera-education", "commit": "bdafe58e4629136135254689dbe14c1bbb537397", "included": false}
+{"family": "rq", "repo": "Root0ne/Malspark", "commit": "0bdea07ec59d0a88b1542bf7a621c6b5462bc7a2", "included": false}
+{"family": "rq", "repo": "SeanWu25/cusp-scientific-foresight", "commit": "3b403b5d9ccc3fc2346e23e9e563c8dceb3ba84f", "included": false}
+{"family": "rq", "repo": "Smile-SA/hots", "commit": "438b5403de038a18bf6bcdef5e5410b3f6949906", "included": false}
+{"family": "rq", "repo": "StackStorm/st2", "commit": "d7293fed0f214e5f9599c2a81646503449ddce96", "included": false}
+{"family": "rq", "repo": "Supreme-Ultimate/shotloom", "commit": "78b65e24a587052ff2c0c4ccae72575295bde34f", "included": true, "hits": [{"file": "backend/routers/analysis.py", "line": 315, "rule": "QL007"}], "lint_rc": 0}
+{"family": "rq", "repo": "The-AI-Alliance/allycat", "commit": "deb4b10196a1a7ceb12f19a0266f9a2d21bc6f21", "included": false}
+{"family": "rq", "repo": "Vacancy1016/Multi-Agent-project", "commit": "43790f38704f096f68e2fe8e15a95ad73de08dca", "included": true, "hits": [], "lint_rc": 0}
+{"family": "rq", "repo": "Yanyutin753/LambChat", "commit": "6fa62a6a117c5d45a7490e61d15a3bdc538ff0eb", "included": false}
+{"family": "rq", "repo": "Zleap-AI/SAG-Benchmark", "commit": "bb7f82751ba1576219f9d9ebd021128603d130c3", "included": false}
+{"family": "rq", "repo": "agentvfs/vfs-bench", "commit": "f0a799a5e18e5855c6d8e1bf4c0aac7aaecad29c", "included": false}
+{"family": "rq", "repo": "ai-dynamo/aiperf", "commit": "5ab3947c729524e42f11e1429d4108f39b31b864", "included": false}
+{"family": "rq", "repo": "airblackbox/airblackbox", "commit": "178455c892f697032b154bf2ee53516bf2b821b2", "included": false}
+{"family": "rq", "repo": "akbaritabar/Course_introduction_to_computational_social_science", "commit": "dbccb5410d994bc128aa6808bd52e08cdd248648", "included": false}
+{"family": "rq", "repo": "albertosca/moonlighter", "commit": "e4b7a49612367f1269aefd2a3772cdc3d3297f1f", "included": false}
+{"family": "rq", "repo": "arun3676/ai-learning-path-generator", "commit": "def6fe056f572c8048af5a32a20c315d95ad8893", "included": true, "hits": [{"file": "backend/routes.py", "line": 49, "rule": "QL007"}], "lint_rc": 0}
+{"family": "rq", "repo": "bamboo-cms/bamboo", "commit": "a5140922c60dd17d582e40e4e4190a4d2d9bca06", "included": true, "hits": [], "lint_rc": 0}
+{"family": "rq", "repo": "bbstats/chimeraboost", "commit": "4bb906587f00bdc6b864803009ae0ef29b01d152", "included": false}
+{"family": "rq", "repo": "berquist/pymolresponse", "commit": "ed48efaa91c10c4cac1c344b38e5324abbab17f0", "included": false}
+{"family": "rq", "repo": "bilkent-sna/crowd", "commit": "6536588ccb056897f3b88b28dba82dcde6752e2b", "included": false}
+{"family": "rq", "repo": "blechschmidt/certbot-dns-local", "commit": "c615265fb02c15cee62063dbbbdf45054f3b5485", "included": false}
+{"family": "rq", "repo": "bones-studio/seed-viewer", "commit": "d9963c21bee413e7eb63c1b88ae01cdcb2cf3601", "included": false}
+{"family": "rq", "repo": "bot-32142/ContextWeave", "commit": "a1e10a18e990b5e1e4a4b69296289ae94c9eae42", "included": false}
+{"family": "rq", "repo": "calabi-inc/rtsm", "commit": "7bad0646cd622b2f286840609e90db791016cd85", "included": false}
+{"family": "rq", "repo": "castlecraft/custom_containers", "commit": "319e8d11f5220cf670eb80b8494c616f8f4a8df3", "included": true, "hits": [], "lint_rc": 0}
+{"family": "rq", "repo": "chenfu-user/VMTS", "commit": "c7d9ce86178f07d605bd9ea404be4a767273da93", "included": false}
+{"family": "rq", "repo": "csvpath/csvpath", "commit": "a33284844b45905ff08f99cf00314afea3bb55a7", "included": false}
+{"family": "rq", "repo": "cuga-project/cuga-agent", "commit": "b7828176c7b6875cdb5ac4c6168c3ddc4e82e479", "included": false}
+{"family": "rq", "repo": "cure-lab/ArbiterOS", "commit": "78a8f98b1f1b4fdd2d875a058f52896cb588f8cf", "included": true, "hits": [], "lint_rc": 0}
+{"family": "rq", "repo": "curvedinf/wove", "commit": "c71a5368c431a3a027b1e8e3ea4d8e8d75319034", "included": true, "hits": [], "lint_rc": 0}
+{"family": "rq", "repo": "cytomining/CytoDataFrame", "commit": "bfa513a1ab805fb588691c25ac61d630515b3f14", "included": false}
+{"family": "rq", "repo": "dagster-io/project-dagster-university", "commit": "c1989a218f4e1f43765cbfe6b00801546176ace5", "included": false}
+{"family": "rq", "repo": "damianosmel/GenOtoScope", "commit": "06139da96b96e4530731cc0a59791271b7f8f24a", "included": true, "hits": [{"file": "genotoscope/website/routes.py", "line": 53, "rule": "QL007"}], "lint_rc": 0}
+{"family": "rq", "repo": "datacoolie/datacoolie", "commit": "12a2ed8a4c95226321094f504eea6c0d47768940", "included": false}
+{"family": "rq", "repo": "dbose/modelith", "commit": "3a2eb04448ec1f01cf716484d1426b0428f7feb7", "included": false}
+{"family": "rq", "repo": "diogomatoschaves/MyCryptoBot", "commit": "4f6a3d0e3584df65b717eee5aecdac8aba055b17", "included": true, "hits": [{"file": "model/service/app.py", "line": 126, "rule": "QL007"}], "lint_rc": 0}
+{"family": "rq", "repo": "discovery-unicamp/Minerva", "commit": "d2fd0d89d0f71899552a0690ea84976adb0530ac", "included": false}
+{"family": "rq", "repo": "dreamlabs-co/dreamlabs", "commit": "15d144ce7c01e1b9220bb0162624ed4d0df1ff3a", "included": false}
+{"family": "rq", "repo": "enku/gentoo-build-publisher", "commit": "0165e21375692c0748a028a98a835d9958240967", "included": true, "hits": [], "lint_rc": 0}
+{"family": "rq", "repo": "eren23/attocode", "commit": "d21966d30133582d8a79132ebfa7c241e7f362cf", "included": false}
+{"family": "rq", "repo": "evaleval/every_eval_ever", "commit": "8ac62fb11398acd584b9a43b7db38746b1c8ee33", "included": false}
+{"family": "rq", "repo": "facebookresearch/advgame", "commit": "e353696bed386812bfad1e5c957155a2c9fedd71", "included": false}
+{"family": "rq", "repo": "fivetran/community_connectors", "commit": "340c8829b45db39b3a36b508b893b5231b89d375", "included": false}
+{"family": "rq", "repo": "goldmansachs/gs-quant", "commit": "e3d98c600811fa4a77016919aebe3ea964c2e61c", "included": false}
+{"family": "rq", "repo": "graze-social/grazer", "commit": "19b5c98b3eb345592af4f9a97d9ecf390baf6bc8", "included": true, "hits": [], "lint_rc": 0}
+{"family": "rq", "repo": "growgraph/graflo", "commit": "8661fa6938baadcbb1a3cfc65d4f320687991826", "included": false}
+{"family": "rq", "repo": "haesleinhuepf/napari-accelerated-pixel-and-object-classification", "commit": "15807e77de13003f75f343263573b631e2aa87f3", "included": false}
+{"family": "rq", "repo": "hbmartin/legolization", "commit": "f508f7884a3775a7cf6a7c4a42d7646624dfbe95", "included": false}
+{"family": "rq", "repo": "humanfia/qda", "commit": "4762e5fd7a73b2d557bb96f50ba8b723279e2bc3", "included": false}
+{"family": "rq", "repo": "iamVinhNT/QurioDB", "commit": "b632449773f7733fe57a84d33350a892fa9ce1fe", "included": false}
+{"family": "rq", "repo": "ichuang/pyqsp", "commit": "9ef75f0799e162aa8c96cf452e0c21164b73a413", "included": false}
+{"family": "rq", "repo": "infino-ai/infino", "commit": "97dd0fd5b2768206c45ec956323c5e3d65e7b1ae", "included": false}
+{"family": "rq", "repo": "jesson-hh/financial-analyst", "commit": "98f139886c9b0b9895ab6cc90e9d5fe1cc5fcc28", "included": false}
+{"family": "rq", "repo": "keephq/keep", "commit": "4cb4c86cc581127860fda363090daf71cdec313a", "included": false}
+{"family": "rq", "repo": "lazear/mz_parquet", "commit": "cc624330ce586b91b09a053dc5cdf204e62ef452", "included": false}
+{"family": "rq", "repo": "maris-development/beacon", "commit": "9e3e8f19d9134ac433c42d7630418d0124617847", "included": false}
+{"family": "rq", "repo": "mbzuai-ai4bio/BioXArena", "commit": "83f287eff55c4f0e821b35195571f7abc2164070", "included": false}
+{"family": "rq", "repo": "meganoob1337/NoobScribe", "commit": "e5d2718a6fe53ddf60a841f49af0e68cc7327376", "included": true, "hits": [{"file": "services/job_queue.py", "line": 40, "rule": "QL007"}], "lint_rc": 0}
+{"family": "rq", "repo": "memseekai/membukkit", "commit": "66a3c822ef08e2032decf973a626dd46a0d63830", "included": false}
+{"family": "rq", "repo": "microsoft/agent-framework", "commit": "b9385bb774ec1d3a19d736606c38618cc4c75f21", "included": false}
+{"family": "rq", "repo": "mkbhardwas12/mcp-bridgekit", "commit": "c9c1c40e1c8bad493bc1a2a24e97436e0eabe685", "included": true, "hits": [{"file": "src/mcp_bridgekit/core.py", "line": 300, "rule": "QL007"}], "lint_rc": 0}
+{"family": "rq", "repo": "moment-timeseries-foundation-model/TimeSeriesGym", "commit": "b2efc4eb282297bedad2bb0fca2cd6dd6bb7f4cd", "included": false}
+{"family": "rq", "repo": "open-telemetry/opentelemetry-demo", "commit": "bc82e79f8e7224c4604e9f6bf1df2d81cd471d73", "included": false}
+{"family": "rq", "repo": "openteams-ai/whybook", "commit": "8ca43e7d16e11af71fee6847ed769d92b484b6f9", "included": false}
+{"family": "rq", "repo": "plotly/dash-world-cell-towers", "commit": "68590dbda35e0a2fda18c0d9a9514f19ef565dc0", "included": false}
+{"family": "rq", "repo": "practisec/pwnedhub", "commit": "4ff62758a38b6ee900e89b199d09a7e0c8cbabbd", "included": false}
+{"family": "rq", "repo": "psrc/soundcast", "commit": "b505def8577df9759906eae9b73f74d2d21bf9e4", "included": false}
+{"family": "rq", "repo": "quantumlib/ReCirq", "commit": "19f2df5b51f5ee4e4f31c617b1a2246a0b4e2bd5", "included": false}
+{"family": "rq", "repo": "ragleap/ragleap-core", "commit": "4fc70e2d2b4f18e5072853441580639c67f83ff5", "included": true, "hits": [{"file": "core/queue.py", "line": 96, "rule": "QL007"}, {"file": "core/queue.py", "line": 98, "rule": "QL007"}], "lint_rc": 0}
+{"family": "rq", "repo": "riverqueue/riverqueue-python", "commit": "8f9cba177f4167ad07ab354eec394e75a6bcd639", "included": false}
+{"family": "rq", "repo": "runtm-ai/runtm", "commit": "862a863eeea9d1de83e876078f15d6798966540d", "included": true, "hits": [{"file": "packages/api/runtm_api/services/queue.py", "line": 62, "rule": "QL007"}, {"file": "packages/worker/runtm_worker/main.py", "line": 66, "rule": "QL007"}], "lint_rc": 0}
+{"family": "rq", "repo": "sarturko-maker/lq-ai-fork", "commit": "82904157a155ad2926e4ba64447087f7ef1cdb45", "included": false}
+{"family": "rq", "repo": "scriptogre/romanian-law-data", "commit": "885a04dc4536293097d9e3af4c5bb159893c5810", "included": false}
+{"family": "rq", "repo": "sisig-ai/doctor", "commit": "4860bdf425613180762c0b8e40f54734ecb2f66b", "included": true, "hits": [{"file": "src/crawl_worker/tasks.py", "line": 103, "rule": "QL007"}, {"file": "src/web_service/services/admin_service.py", "line": 39, "rule": "QL007"}, {"file": "src/web_service/services/job_service.py", "line": 41, "rule": "QL007"}], "lint_rc": 0}
+{"family": "rq", "repo": "smart-stats/ds4bio_book", "commit": "74148f474472b4261a42dc366765d1fc602a3430", "included": false}
+{"family": "rq", "repo": "stevereiner/flexible-graphrag", "commit": "657364a1887944889cbc7e0e528a099fa07e0dc8", "included": false}
+{"family": "rq", "repo": "themains/piedomains", "commit": "2cad0891ea502a5ae00d3f38f94042be1a4e8d03", "included": false}
+{"family": "rq", "repo": "thibault-wch/Brain-GBM-world-model", "commit": "7992930389e4aa577531f126652025ae375ac4eb", "included": false}
+{"family": "rq", "repo": "thijstakken/MusicService", "commit": "5d2528559e88daaf9143aa2d7a58b2944da6f4e2", "included": true, "hits": [], "lint_rc": 0}
+{"family": "rq", "repo": "tonicanada/sii_chile_xml_to_pdf", "commit": "1ae882b67239ff31c8f61358685e777c2b00c50a", "included": true, "hits": [{"file": "src/service/main.py", "line": 97, "rule": "QL007"}], "lint_rc": 0}
+{"family": "rq", "repo": "tuva-health/FHIR_inferno", "commit": "25f5a00420f5b9733671a096ad1c7f3224ea2068", "included": false}
+{"family": "rq", "repo": "vrk-kpa/opendata", "commit": "f8242ab58d528b90ef3a52ab15815121282ca556", "included": true, "hits": [], "lint_rc": 0}
+{"family": "rq", "repo": "vutrinh274/petquar", "commit": "8e85b750b59614171ec25a7be70feccd037c9d2a", "included": false}
+{"family": "rq", "repo": "xi-zhao/OpenQuantum", "commit": "feb11c75caaa879aeed16c6bfe0512422a632dff", "included": false}
+{"family": "rq", "repo": "yonk-labs/pg-raggraph", "commit": "b305dc9ced05fe309a7e763144f2b79c7f992b30", "included": false}
+{"family": "rq", "repo": "zhangsensen/etf-rotation-strategy", "commit": "fb74774af1bcaeffdcbb2b86954274b3b9b93295", "included": false}
+{"family": "agenda", "repo": "BrunoAndradeDinis/doutor-agenda", "commit": "9e306bdb10d55024affade06bf8ff5b0aa89b7ed", "included": false}
+{"family": "agenda", "repo": "DHTMLX/scheduler", "commit": "dff9efbef56ee657d1b7b6ad13eea4c705ddcd88", "included": false}
+{"family": "agenda", "repo": "Gildaciolopes/doctor-schedule", "commit": "4f1e4b125f71ab6ab3e2874657801ada33e854e0", "included": false}
+{"family": "agenda", "repo": "HackGT/api", "commit": "54fc4096091ca7c8285b3ee68f8839d070bcd667", "included": true, "hits": [{"file": "services/files/package.json", "line": 35, "rule": "QL006"}], "lint_rc": 1}
+{"family": "agenda", "repo": "Igor3Rodrigues/doutor-agenda", "commit": "6c3c43743952e2b221b783c8bb1f0e24f86751dc", "included": false}
+{"family": "agenda", "repo": "RafaeltiMoreira/saas-agenda", "commit": "ab7996bf1ab5faa08f855db8b6c3ac33bbd0b3a3", "included": false}
+{"family": "agenda", "repo": "acidb/mobiscroll", "commit": "3126e0e0a9838190713fc4db4e009901f1c1dd78", "included": false}
+{"family": "agenda", "repo": "agentteamhq/agentteam-email", "commit": "8fd73962c562566c7f21cd92e7e98c1d15f60462", "included": true, "hits": [], "lint_rc": 0}
+{"family": "agenda", "repo": "breejs/bree", "commit": "465a5e2f452048c99790229ba813bed795b9f366", "included": false}
+{"family": "agenda", "repo": "codeforsanjose/project-happening-atm", "commit": "459fa490ad4a45199f929fc651a9692ebf0e2c62", "included": false}
+{"family": "agenda", "repo": "connorads/dotfiles", "commit": "4c90d84101809493397c08dbffdd108042b90c4d", "included": false}
+{"family": "agenda", "repo": "felipemotarocha/doutor-agenda", "commit": "51a54c5a87dd2bef1c5aa9a72d865961c703558d", "included": false}
+{"family": "agenda", "repo": "fileverse/collaboration-server", "commit": "14be7eb74400ada19be92e8e407bfc3581f8f18d", "included": true, "hits": [{"file": "package-lock.json", "line": 3237, "rule": "QL006"}, {"file": "package.json", "line": 42, "rule": "QL006"}], "lint_rc": 1}
+{"family": "agenda", "repo": "graphql/defer-stream-wg", "commit": "203cb5b0ec51f12e49b15b25245a851da70ecf47", "included": false}
+{"family": "agenda", "repo": "igofeleonel/doutor-agenda", "commit": "944f7699c40ee211d51448022f465692533caa48", "included": false}
+{"family": "agenda", "repo": "jembi/openhim-core-js", "commit": "b62a2e4dbdc644128aa47da7fb73d9c6277dbb27", "included": true, "hits": [{"file": "package-lock.json", "line": 3974, "rule": "QL006"}, {"file": "package.json", "line": 45, "rule": "QL006"}], "lint_rc": 1}
+{"family": "agenda", "repo": "molecule-dev/molecule", "commit": "4012ca9aacc5055b73c01fa9bae54d088613137d", "included": false}
+{"family": "agenda", "repo": "nebulajs-com/nebulajs-cloud", "commit": "1463d6d5d2ceead4a2560a94b3be9a2b83ede009", "included": false}
+{"family": "agenda", "repo": "owenliu0924/Miyoria", "commit": "76588fb67949219e278c8dfe3c6591d3f409df24", "included": false}
+{"family": "agenda", "repo": "realDestroyer/org-vscode", "commit": "2184858b4404928a6364b99adf10449e7c3f506d", "included": false}
+{"family": "agenda", "repo": "tsedio/tsed", "commit": "60081cdf0fc3714800272afca362ffac252d1535", "included": true, "hits": [{"file": "packages/third-parties/agenda/package.json", "line": 47, "rule": "QL006"}, {"file": "packages/third-parties/agenda/package.json", "line": 58, "rule": "QL006"}], "lint_rc": 1}
+{"family": "apalis", "repo": "AllTheLines/viewview", "commit": "1f317b02640de3cb18950a605a486c9f5f1fe9cc", "included": true, "hits": [], "lint_rc": 0}
+{"family": "apalis", "repo": "EinarasGar/sverto", "commit": "7fc44c41dd19bbd364a6053c8e276321fcfe8be3", "included": true, "hits": [{"file": "server/dal/Cargo.toml", "line": 30, "rule": "QL002"}], "lint_rc": 0}
+{"family": "apalis", "repo": "IMPHNEN/Ramadhan-Code-Fest-2026", "commit": "219028d7dd01bb97cda4e7156db226a0b34f1c02", "included": true, "hits": [], "lint_rc": 0}
+{"family": "apalis", "repo": "IgnisDa/ryot", "commit": "9fb1cc554629ff498f1c877c5a554547f6997cd2", "included": true, "hits": [], "lint_rc": 0}
+{"family": "apalis", "repo": "ImShyMike/rustytime", "commit": "8e722ba4fc6775d392198ac2ccc50ff2f6e48277", "included": true, "hits": [{"file": "rustytime/Cargo.toml", "line": 64, "rule": "QL002"}], "lint_rc": 0}
+{"family": "apalis", "repo": "LIT-Protocol/chipotle", "commit": "8950d3af72624cb3f0375ac0ca1a17f474f7c30d", "included": true, "hits": [], "lint_rc": 0}
+{"family": "apalis", "repo": "MystenLabs/walrus-memory", "commit": "2e3f9f005c982da5a6a0d071488bc56497833d8d", "included": true, "hits": [], "lint_rc": 0}
+{"family": "apalis", "repo": "NEAR-DevHub/trezu", "commit": "731f43f55f474914e9b3cc6ee525ab6b28f66dc3", "included": true, "hits": [{"file": "nt-be/Cargo.toml", "line": 69, "rule": "QL002"}], "lint_rc": 0}
+{"family": "apalis", "repo": "OpenZeppelin/openzeppelin-relayer", "commit": "b0d2ab3fd8baee046c83fd8cd22408bc137d1227", "included": true, "hits": [], "lint_rc": 0}
+{"family": "apalis", "repo": "RuneLabsxyz/PonziLand", "commit": "b84730dd0775b446443ae9a9199695a475e1fd39", "included": true, "hits": [], "lint_rc": 0}
+{"family": "apalis", "repo": "TouhouCloudMusic/thcdb", "commit": "9d63289b42fb216705516a9e8941eb72873aef05", "included": true, "hits": [], "lint_rc": 0}
+{"family": "apalis", "repo": "actix/examples", "commit": "c7b93e9d8bc8515cf29e37b865d2803f195e136e", "included": true, "hits": [], "lint_rc": 0}
+{"family": "apalis", "repo": "akhildevelops/summarizer", "commit": "e37152adc0181f13c0c93f5d437da1d3d9e300bb", "included": true, "hits": [], "lint_rc": 0}
+{"family": "apalis", "repo": "constructorfabric/gears-rust", "commit": "e966bb78cec1e98b0228a49404c536cf8c3dcaa7", "included": true, "hits": [], "lint_rc": 0}
+{"family": "apalis", "repo": "cronwatchdev/cronwatch", "commit": "ff55887c7c694bccfcb2f1efdae11e8697ee8007", "included": true, "hits": [{"file": "packages/rust/cronwatch-apalis/Cargo.toml", "line": 44, "rule": "QL002"}], "lint_rc": 0}
+{"family": "apalis", "repo": "crownshy/comhairle", "commit": "688540dca890afe410b95bbab5910a7562aa66fe", "included": true, "hits": [], "lint_rc": 0}
+{"family": "apalis", "repo": "dalmasonto/umbral", "commit": "c43afca621e02f336a51cf42ae52827a327f4aad", "included": true, "hits": [], "lint_rc": 0}
+{"family": "apalis", "repo": "elasticdotventures/_b00t_", "commit": "81d0f1bde6fa87fc2625e091b0d81e2bc4e6352c", "included": true, "hits": [{"file": "b00t-j0b-py/src/b00t_j0b_py/adk_integration.py", "line": 515, "rule": "QL007"}, {"file": "b00t-j0b-py/src/b00t_j0b_py/cli.py", "line": 52, "rule": "QL007"}, {"file": "b00t-j0b-py/src/b00t_j0b_py/cli.py", "line": 94, "rule": "QL007"}, {"file": "b00t-j0b-py/src/b00t_j0b_py/cli.py", "line": 194, "rule": "QL007"}, {"file": "b00t-j0b-py/src/b00t_j0b_py/pydantic_ai_jobs.py", "line": 41, "rule": "QL007"}, {"file": "b00t-j0b-py/src/b00t_j0b_py/pydantic_ai_jobs.py", "line": 120, "rule": "QL007"}, {"file": "b00t-j0b-py/src/b00t_j0b_py/pydantic_ai_jobs.py", "line": 187, "rule": "QL007"}, {"file": "b00t-j0b-py/src/b00t_j0b_py/pydantic_ai_jobs.py", "line": 226, "rule": "QL007"}], "lint_rc": 0}
+{"family": "apalis", "repo": "facet-rs/facet-format", "commit": "4279debff780ae1cd5b028201f446c26594b1120", "included": true, "hits": [], "lint_rc": 0}
+{"family": "apalis", "repo": "forklaunch/forklaunch", "commit": "4aabddb2f7fc742582b1d8ddd99946b0be7eedd2", "included": true, "hits": [], "lint_rc": 0}
+{"family": "apalis", "repo": "getong/rust_example", "commit": "a029f87332e32f61b0a27a3759c11faeb6878f60", "included": true, "hits": [], "lint_rc": 0}
+{"family": "apalis", "repo": "gradatum/gradatum", "commit": "c4856641817e2df65f3c58daeab7320d6561f77a", "included": true, "hits": [], "lint_rc": 0}
+{"family": "apalis", "repo": "importantimport/hatsu", "commit": "549f12f13467edd09cc6b348f6bb6c650e9d306a", "included": true, "hits": [], "lint_rc": 0}
+{"family": "apalis", "repo": "jorgehermo9/gq", "commit": "16126be8b62cd1b5fce0bc96cad94c867888a494", "included": true, "hits": [], "lint_rc": 0}
+{"family": "apalis", "repo": "joshrotenberg/tower-resilience", "commit": "96367cd9b9b3b536ec02332db4eb8f9b716a6f42", "included": true, "hits": [], "lint_rc": 0}
+{"family": "apalis", "repo": "krivahtoo/stamon", "commit": "8653c6351f018037a186a207ab1cc7c979ba93f2", "included": true, "hits": [], "lint_rc": 0}
+{"family": "apalis", "repo": "kubiyabot/skill", "commit": "2da08070211c0a44525eb6c9ef7ee73680f67807", "included": true, "hits": [], "lint_rc": 0}
+{"family": "apalis", "repo": "moeru-ai/plast-mem", "commit": "611103456d953c9a74452f4239817b3468f94bba", "included": true, "hits": [{"file": "Cargo.toml", "line": 44, "rule": "QL002"}], "lint_rc": 0}
+{"family": "apalis", "repo": "mwananchi-tech/bunge-bits", "commit": "da54e13bf8585abb9ece46dde575cd90113304ad", "included": true, "hits": [], "lint_rc": 0}
+{"family": "apalis", "repo": "nix-dyn-drv/mars", "commit": "51233648df8532f328ea44d509d20bb29cb37a65", "included": true, "hits": [{"file": "shards/38/Cargo.toml", "line": 55, "rule": "QL002"}], "lint_rc": 0}
+{"family": "apalis", "repo": "olivertgwalton/riven-rs", "commit": "8783087abed1033a29f8e96aed7f52a7fa682753", "included": true, "hits": [{"file": "crates/riven-queue/src/workers.rs", "line": 347, "rule": "QL001"}], "lint_rc": 1}
+{"family": "apalis", "repo": "oxy-hq/oxygen", "commit": "eb2830228177bc1a53209d749bcd741465810443", "included": true, "hits": [], "lint_rc": 0}
+{"family": "apalis", "repo": "patr-cloud/patr", "commit": "0abf411f666a22609f8754d2454c774f3410c3aa", "included": true, "hits": [{"file": "Cargo.toml", "line": 29, "rule": "QL002"}], "lint_rc": 0}
+{"family": "apalis", "repo": "phoenix741/woodstock-backup", "commit": "b827fd950370254bdb4a3a974c0babf866ddbbfe", "included": true, "hits": [], "lint_rc": 0}
+{"family": "apalis", "repo": "r33drichards/mcp-js", "commit": "3224036cbecb8e9fd001532b1253a228cc496d42", "included": true, "hits": [], "lint_rc": 0}
+{"family": "apalis", "repo": "shuttle-hq/shuttle-examples", "commit": "9faaad4b55069df96702377067e05e7d1fbbb6e3", "included": true, "hits": [], "lint_rc": 0}
+{"family": "apalis", "repo": "stumpapp/stump", "commit": "79ead35a68dc9bdfac673e92b0ef6b24fd31bd43", "included": true, "hits": [], "lint_rc": 0}
+{"family": "apalis", "repo": "summer-rs/summer-rs", "commit": "8e7356ee9068768d70f2a9a954467f1b0503d6ac", "included": true, "hits": [{"file": "Cargo.toml", "line": 46, "rule": "QL002"}], "lint_rc": 0}
+{"family": "apalis", "repo": "suxyu/hyprnote", "commit": "e2d0f10307db6a985496c7cee0a4542daed726c1", "included": true, "hits": [], "lint_rc": 0}
+{"family": "apalis", "repo": "ton-blockchain/acton", "commit": "3016ae16f8bc38f67af4b7a8c364fe6607f38106", "included": true, "hits": [], "lint_rc": 0}
+{"family": "apalis", "repo": "tx7do/rushwind-admin", "commit": "1e11006146c7247bfb00911c5a493682e914b2e0", "included": true, "hits": [], "lint_rc": 0}
+{"family": "apalis", "repo": "universal-inbox/universal-inbox", "commit": "fe0a93b061c32e2ea5b9b6f47f78a7e3fd4d8ddb", "included": true, "hits": [], "lint_rc": 0}
+{"family": "apalis", "repo": "useindelible/indelible", "commit": "170ae449c7cc50d1459cc6ac8ebea8550f5df237", "included": true, "hits": [], "lint_rc": 0}
+{"family": "apalis", "repo": "zino-rs/zino", "commit": "943ace0622928e523767e47bb049172eb218b5a0", "included": true, "hits": [], "lint_rc": 0}

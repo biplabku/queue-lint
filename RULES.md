@@ -37,9 +37,9 @@ Every rule comes from a confirmed finding in `projects/queue-chaos/FINDINGS.md`.
 - Limits: version advisory only. It matches an exact `5.7.0` pin or lock entry, not ranges that might resolve to it. Remove the rule once a fixed kombu is out.
 
 ## QL006 agenda <= 6.2.8
-- Evidence: agenda/agenda#1824; fix in PR agenda/agenda#1825 (open). queue-chaos D12b flag 2 (https://github.com/biplabku/queue-chaos/blob/main/experiments/historical/D12b-results.md): 284 duplicate runs in 9,600 jobs without the fix, 0 with it.
-- Fix: apply the PR or wait for a release containing it.
-- Limits: package.json exact pins and `^`/`~` ranges are judged by their lower bound, so a `^6.0.0` that resolves to a newer release is a false positive; `package-lock.json` is the reliable signal. `>=`, `*` and tags are skipped. The PR is still open, so being above 6.2.8 does not mean the bug is fixed; this rule only fires on versions up to 6.2.8.
+- Evidence: agenda/agenda#1824, confirmed by the maintainer and fixed in agenda 6.2.9 (agenda/agenda#1827, the maintainer's compare-and-set patch; our PR #1825 was closed as superseded). queue-chaos D12b flag 2 (https://github.com/biplabku/queue-chaos/blob/main/experiments/historical/D12b-results.md): 284 duplicate runs in 9,600 jobs without the fix, 0 with it.
+- Fix: upgrade to agenda 6.2.9 or later.
+- Limits: package.json exact pins and `^`/`~` ranges are judged by their lower bound, so a `^6.0.0` that resolves to a newer release is a false positive; `package-lock.json` is the reliable signal. `>=`, `*` and tags are skipped.
 
 ## QL007 rq enqueue without retry (heuristic)
 - Evidence: documented rq behavior, not a queue-chaos measurement: a job whose worker is killed is moved to the FailedJobRegistry unless a `Retry` is set on the job.

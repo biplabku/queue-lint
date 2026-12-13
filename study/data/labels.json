@@ -1,0 +1,10 @@
+{
+ "_note": "Labels written 2026-12-13 after reading each hit (PROTOCOL.md validation). TP = rule condition holds in application/library code; FP = not applicable; UNSURE = cannot tell from the repo.",
+ "QL001": {"0": "TP: should_restart always true, no backoff, fixed worker name (WorkerBuilder::new($name)), apalis-redis dep"},
+ "QL002": {"0":"TP","1":"FP: nix-dyn-drv/mars lists apalis-postgres in a dataset Cargo.toml, no Rust code uses it","2":"TP","3":"TP","4":"TP","5":"TP","6":"TP","7":"TP"},
+ "QL004": {"0":"TP: broker redis","1":"TP: broker redis"},
+ "QL005": {"0":"TP","1":"TP","2":"TP","3":"TP","4":"TP","5":"TP","6":"TP","7":"TP","8":"TP","9":"TP"},
+ "QL006": {"0":"TP version (lock 5.0.0); bug presence before 6.x unverified","1":"UNSURE: tsed peerDependency ^6.2.5 resolves to a fixed release","2":"TP version (^4.3.0); bug presence before 6.x unverified","3":"TP version (lock 5.0.0); unverified before 6.x","4":"TP version (^5.0.0); unverified before 6.x","5":"TP version (^5.0.0); unverified before 6.x","6":"UNSURE: tsed devDependency ^6.2.5, no lock checked"},
+ "QL007": {"14":"FP: docstring example","15":"FP: docstring example","19":"FP: docstring example"},
+ "QL008": {"2":"FP: test/ directory","3":"TP: per-task acks_late, comment expects redelivery after worker restart","5":"FP: code template in documentation","9":"FP: test/ directory","10":"FP: tests_integration/ (app sets reject_on_worker_lost globally)"}
+}
